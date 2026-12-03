@@ -5,7 +5,7 @@ OC.L10N.register(
     "Remove rule" : "Verwijderen regel",
     "Add" : "Toevoegen",
     "Failed to save settings" : "Kon instellingen niet opslaan",
-    "Failed to create tag \"{tag}\"" : "Aanmaken label \"{tag}\" mislukt",
+    "Failed to create tag \"{tag}\"" : "Label \"{tag}\" maken is mislukt",
     "Add new label" : "Voeg nieuw label toe"
 },
 "nplurals=2; plural=(n != 1);");
