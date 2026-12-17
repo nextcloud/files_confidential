@@ -8,6 +8,24 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [5.2.0] - 2026-12-17
+
+### Added
+
+- Support audit logging [#286](https://github.com/nextcloud/files_confidential/pull/286) @lukasdotcom
+- Allow creation of restricted tags from classification settings [#276](https://github.com/nextcloud/files_confidential/pull/276) @Fefaine
+
+### Changed
+
+- Support Nextcloud 36 [#281](https://github.com/nextcloud/files_confidential/pull/281) @nickvergessen
+- Update dependencies and workflows [#288](https://github.com/nextcloud/files_confidential/pull/288) @lukasdotcom
+- Add release relay job [#283](https://github.com/nextcloud/files_confidential/pull/283) @AndyScherzinger
+- Update workflows [#268](https://github.com/nextcloud/files_confidential/pull/268) @lukasdotcom
+
+### Fixed
+
+- Update npm dependencies to fix security advisories [#269](https://github.com/nextcloud/files_confidential/pull/269)
+
 ## [5.1.0] - 2026-06-24
 
 ### Changed
