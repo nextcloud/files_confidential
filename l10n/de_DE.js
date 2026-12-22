@@ -27,7 +27,7 @@ OC.L10N.register(
     "Search keywords within documents" : "Schlüsselwörter in Dokumenten suchen",
     "Search keyword" : "Suchbegriff",
     "Remove search keyword" : "Suchbegriff entfernen",
-    "Can not add new label, until all labels have a tag assigned." : "Es kann so lange kein neues Etikett hinzugefügt werden, bis allen Etiketten ein Schlagwort zugewiesen ist.",
+    "Can not add new label, until all labels have a tag assigned." : "Es kann so lange kein neues Label hinzugefügt werden, bis allen Labels ein Schlagwort zugewiesen ist.",
     "Failed to save settings" : "Einstellungen konnten nicht gespeichert werden",
     "Policy uploaded successfully" : "Richtlinie hochgeladen",
     "Tag \"{tag}\" created successfully" : "Schlagwort \"{tag}\" erstellt",
@@ -38,6 +38,6 @@ OC.L10N.register(
     "Previous labels will be overwritten after successful file upload" : "Vorherige Etiketten werden nach erfolgreichem Datei-Upload überschrieben.",
     "Classification rules" : "Klassifizierungsregeln",
     "Define classification rules that apply tags to different documents. Based on these tags you can define rules in Nextcloud Flow." : "Klassifizierungsregeln definieren, die Schlagworte auf verschiedene Dokumente anwenden. Basierend auf diesen Schlagworten können Sie Regeln in Nextcloud Flow definieren.",
-    "Add new label" : "Neue Bezeichnung hinzufügen"
+    "Add new label" : "Neues Label hinzufügen"
 },
 "nplurals=2; plural=(n != 1);");
