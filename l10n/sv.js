@@ -19,7 +19,7 @@ OC.L10N.register(
     "Metadata value" : "Metadatavärde",
     "Add" : "Lägg till",
     "… or if document contains" : "… eller om dokumentet innehåller",
-    "Enter Regular Expression" : "Ange reguljärt uttryck",
+    "Enter Regular Expression" : "Ange ett reguljärt uttryck",
     "Search expressions within documents" : "Sök efter uttryck i dokument",
     "Remove search expression" : "Ta bort sökuttryck",
     "Regular search expression" : "Reguljärt sökuttryck",
@@ -35,7 +35,7 @@ OC.L10N.register(
     "Business Authorization Framework" : "Business Authorization Framework",
     "Upload your TSCP/BAILS policy classification labels (XML format)" : "Ladda upp klassificeringsetiketter för TSCP-/BAILS-policyer (XML-format)",
     "Upload policy" : "Ladda upp policy",
-    "Previous labels will be overwritten after successful file upload" : "Tidigare etiketter skrivs över när filen har laddats upp utan fel",
+    "Previous labels will be overwritten after successful file upload" : "Tidigare etiketter skrivs över när filen har laddats upp",
     "Classification rules" : "Klassificeringsregler",
     "Define classification rules that apply tags to different documents. Based on these tags you can define rules in Nextcloud Flow." : "Definiera klassificeringsregler som tilldelar taggar till olika dokument. Utifrån dessa taggar kan du definiera regler i Nextcloud Flow.",
     "Add new label" : "Lägg till ny etikett"
